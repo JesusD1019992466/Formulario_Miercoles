@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Comic Sans MS, sans-serif;
+    background-color: hsl(0, 4%, 38%);
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.title {
+    color: rgb(0, 0, 0);
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.form {
+    background-color: #000000;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ffffff;
+    color: #3e4247;
+    font-size: 16px;
+}
+
+.form-group textarea {
+    height: 80px;
+    resize: none;
+}
+
+/* Radio buttons */
+.radio-group {
+    margin-top: 10px;
+}
+
+.radio-label {
+    display: block;
+    color: rgb(0, 0, 0);
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.radio-label input[type="radio"] {
+    margin-right: 8px;
+    width: auto;
+}
+
+/* Checkboxes */
+.checkbox-group {
+    margin-top: 10px;
+}
+
+.checkbox-label {
+    display: block;
+    color: rgb(0, 0, 0);
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+    margin-right: 8px;
+    width: auto;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #D4A574;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
