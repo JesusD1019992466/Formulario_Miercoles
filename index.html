@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario SENA</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="title">FORMULARIO SENA</h1>
+      <form class="form">
+        <div class="form-group">
+          <label for="nombre">Nombre</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Por favor ingrese su nombre"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="Correo">Correo</label>
+          <input
+            type="correo"
+            id="correo"
+            name="correo"
+            placeholder="Por favor ingrese su correo"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="edad">Edad</label>
+          <input
+            type="numero"
+            id="edad"
+            name="edad"
+            placeholder="Por favor ingrese su edad"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="estudios">Estudios</label>
+          <select id="estudios" name="estudios">
+            <option value="">Seleccione una opcion</option>
+            <option value="opcion1">Bachillerato</option>
+            <option value="opcion2">Tecnico</option>
+            <option value="opcion3">Tecnologo</option>
+            <option value="opcion4">Titulo Profesional</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Cual es tu genero?</label>
+          <div class="radio-group">
+            <label class="radio-label">
+              <input type="radio" name="masculino" value="masculino" />
+              <span class="radio-custom"></span>
+              Masculino
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="femenino" value="femenino" />
+              <span class="radio-custom"></span>
+              Femenino
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="estado-civil">Cual es tu Estado Civil</label>
+          <select id="estado-civil" name="estado-civil">
+            <option value="">Seleccione una opcion</option>
+            <option value="Soltero (a))">Soltero (a)</option>
+            <option value="Casado (a)">Casado (a)</option>
+            <option value="Viudo (a)">Viudo (a)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Tipo de Documento de Identidad</label>
+          <div class="checkbox-group">
+            <label class="checkbox-label">
+              <input
+                type="checkbox"
+                name="Documento"
+                value="Cedula Ciudadana"
+              />
+              <span class="checkbox-custom"></span>
+              Ceduda Ciudadana
+            </label>
+            <label class="checkbox-label">
+              <input
+                type="checkbox"
+                name="Documento"
+                value="Tarjerta de Identidad"
+              />
+              <span class="checkbox-custom"></span>
+              Tarjerta de Identidad
+            </label>
+            <label class="checkbox-label">
+              <input
+                type="checkbox"
+                name="Documento"
+                value="Cedula de Extranjeria"
+              />
+              <span class="checkbox-custom"></span>
+              Cedula de Extranjeria
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="Documento" value="Pasaporte" />
+              <span class="checkbox-custom"></span>
+              Pasaporte
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="comments">Informacion Adicional</label>
+          <textarea
+            id="comments"
+            name="comments"
+            placeholder="Por favor ingrese informacion adicional"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Guardar</button>
+      </form>
+    </div>
+  </body>
+</html>
